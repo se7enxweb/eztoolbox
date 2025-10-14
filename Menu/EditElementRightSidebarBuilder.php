@@ -52,7 +52,6 @@ class EditElementRightSidebarBuilder extends AbstractBuilder
                         [
                             'uri' => $options['edit_button_name'],
                             'label' => $this->translator->trans(self::ITEM__EDIT, [], 'sqli_admin'),
-                            'extras' => ['icon' => 'edit'],
                         ]
                     )
                 ]
@@ -69,7 +68,6 @@ class EditElementRightSidebarBuilder extends AbstractBuilder
                         'data-click' => sprintf('#%s', $options['save_button_name']),
                     ],
                     'label' => $this->translator->trans(self::ITEM__SAVE, [], 'sqli_admin'),
-                    'extras' => ['icon' => 'save'],
                 ]
             )
                 ]);
@@ -81,7 +79,6 @@ class EditElementRightSidebarBuilder extends AbstractBuilder
                 [
                     'uri' => $options['cancel_url'],
                     'label' => $this->translator->trans(self::ITEM__CANCEL, [], 'sqli_admin'),
-                    'extras' => ['icon' => 'circle-close'],
                 ]
             )
         );

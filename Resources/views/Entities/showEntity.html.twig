@@ -44,7 +44,7 @@
                 </td>
                 <td>
                     {{ form_widget( filter_form.filter ) }}
-                    <a class="btn"
+                    <a class="btn ibexa-btn ibexa-btn--secondary"
                        href="{{ path('sqli_eztoolbox_entitymanager_entity_homepage_reset_filter', {'fqcn': fqcn}) }}">
                         {{ 'entity.button.label.reset'|trans( {}, 'sqli_admin' ) }}
                     </a>
@@ -182,7 +182,7 @@
         <a title="{{ 'entity.button.alt.create'|trans|desc('Create a new line') }}"
            href="{{ path( 'sqli_eztoolbox_entitymanager_entity_create_element',
                { 'fqcn': fqcn } ) }}"
-           class="btn btn-primary">
+           class="btn ibexa-btn ibexa-btn--primary">
             <svg class="ibexa-icon ibexa-icon-create">
                 <use xlink:href="{{ asset('bundles/ibexaadminui/img/ibexa-icons.svg') }}#create"></use>
             </svg>
@@ -195,7 +195,7 @@
         <a title="{{ 'entity.button.alt.export_csv'|trans|desc('Export into CSV file') }}"
            href="{{ path( 'sqli_eztoolbox_entitymanager_entity_export_csv',
                { 'fqcn': fqcn } ) }}"
-           class="btn btn-primary">
+           class="btn ibexa-btn ibexa-btn--primary">
             <svg class="ibexa-icon ibexa-icon-form-data">
                 <use xlink:href="{{ asset('bundles/ibexaadminui/img/ibexa-icons.svg') }}#form-data"></use>
             </svg>

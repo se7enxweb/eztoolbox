@@ -28,7 +28,7 @@
 {% block content %}
     <div class="row align-items-stretch ibexa-main-row">
         {% block left_sidebar %}{% endblock left_sidebar %}
-        <div class="container px-0 pb-4 mt-3 ibexa-content-edit-container">
+        <div class="container px-0 mt-3 ibexa-content-edit-container">
             {{ form_start(form, {'attr': {'class': 'ibexa-form-validate'}}) }}
 
             {% for field in form.children %}
@@ -40,8 +40,8 @@
             {{ form_end(form) }}
         </div>
         {% block right_sidebar_wrapper %}
-            <div class="col-sm-1 pt-4 px-0 bg-secondary ibexa-context-menu">
-                <div class="ibexa-sticky-container">
+            <div class="ibexa-edit-header__context-actions">
+                <ul class="ibexa-context-menu">
                     {% set sidebar_right = knp_menu_get('sqli_eztoolbox.admin.edit_element.sidebar_right',
                         [],
                         {
@@ -51,7 +51,7 @@
                         }
                     ) %}
                     {{ knp_menu_render(sidebar_right, {'template': '@ibexadesign/ui/menu/sidebar_right.html.twig'}) }}
-                </div>
+                </ul>
             </div>
         {% endblock %}
     </div>

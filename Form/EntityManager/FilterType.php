@@ -78,7 +78,7 @@ class FilterType extends AbstractType
                 ),
                 'attr' =>
                     [
-                        'class' => "btn-primary btn",
+                        'class' => "btn ibexa-btn ibexa-btn--primary",
                     ],
             ]
         );
